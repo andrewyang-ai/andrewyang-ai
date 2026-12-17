@@ -1,10 +1,3 @@
-<picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="../assets/ship-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="../assets/ship-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/ship-dark.svg">
-  <img width="100%" src="../assets/ship-light.svg" alt="Hey, I’m Andrew. I talk to people about what they need and build what’s missing. A pixel bear launches a rocket in San Francisco, New York, Beijing, and Montréal.">
-</picture>
-
-<a href="./coffee.md"><img src="../assets/coffee-button.svg" width="114" alt="Coffee"></a> <a href="./ship.md"><img src="../assets/ship-button.svg" width="114" alt="Ship it"></a>
+<p><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="../assets/github-ship-mobile-dark.svg"><source media="(max-width: 620px)" srcset="../assets/github-ship-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="../assets/github-ship-dark.svg"><img align="top" width="100%" src="../assets/github-ship-light.svg" alt="Hey, I’m Andrew. I talk to people about what they need and build what’s missing. A pixel bear launches a rocket in San Francisco, New York, Beijing, and Montréal."></picture><a href="./coffee.md"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="../assets/coffee-button-mobile-dark.svg"><source media="(max-width: 620px)" srcset="../assets/coffee-button-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="../assets/coffee-button-dark.svg"><img align="top" width="50%" src="../assets/coffee-button-light.svg" alt="Coffee"></picture></a><a href="./ship.md"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="../assets/ship-button-mobile-dark.svg"><source media="(max-width: 620px)" srcset="../assets/ship-button-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="../assets/ship-button-dark.svg"><img align="top" width="50%" src="../assets/ship-button-light.svg" alt="Ship it"></picture></a></p>
 
 [← Back to Andrew’s profile](https://github.com/andrewyang-ai)
