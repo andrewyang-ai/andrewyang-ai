@@ -36,4 +36,4 @@
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg"><img src="./assets/contact-light.svg" alt="Contact me"></picture>
 
-<a href="https://www.linkedin.com/in/andrew-yang-1765471b6/"><img src="./assets/linkedin.svg" alt="" width="16"> <samp>LinkedIn</samp></a> &nbsp; · &nbsp; <a href="https://x.com/drewdotai"><img src="./assets/x.svg" alt="X" width="16"> <samp>@drewdotai</samp></a> &nbsp; · &nbsp; <a href="mailto:andrewcxyang@gmail.com"><img src="./assets/email.svg" alt="" width="16"> <samp>andrewcxyang@gmail.com</samp></a>
+<a href="https://www.linkedin.com/in/andrew-yang-1765471b6/"><img src="./assets/linkedin.svg" alt="" width="16"> <samp>LinkedIn</samp></a> &nbsp; · &nbsp; <a href="https://x.com/drewdotai"><img src="./assets/x.svg" alt="X" width="16"> <samp>@drewdotai</samp></a> &nbsp; · &nbsp; <samp><a href="mailto:andrewcxyang@gmail.com"><img src="./assets/email.svg" alt="" width="16"> andrewcxyang&#64;gmail.com</a></samp>
