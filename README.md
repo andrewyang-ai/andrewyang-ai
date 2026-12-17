@@ -24,10 +24,10 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/traces-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/traces-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/traces-dark.svg">
-  <img width="100%" src="./assets/traces-light.svg" alt="p5.js design tools. I built a canvas so researchers at Cornell’s Hybrid Body Lab could design circuit traces for on-skin devices. HCI research support.">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/p5-canvas-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/p5-canvas-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p5-canvas-dark.svg">
+  <img width="100%" src="./assets/p5-canvas-light.svg" alt="p5.js design tools. I built a canvas so researchers at Cornell’s Hybrid Body Lab could design circuit traces for on-skin devices. HCI research support.">
 </picture>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg"><img src="./assets/contact-light.svg" alt="Contact me"></picture>
