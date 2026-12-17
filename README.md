@@ -1,33 +1,37 @@
 <picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/bear-status-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/bear-status-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bear-status-dark.svg">
-  <img width="100%" src="./assets/bear-status-light.svg" alt="Hey, I’m Andrew. I talk to people about what they need and build what’s missing. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/bear-still-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/bear-still-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/bear-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bear-still-light.svg">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/bear-intro-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/bear-intro-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bear-intro-dark.svg">
+  <img width="100%" src="./assets/bear-intro-light.svg" alt="Hey, I’m Andrew. I talk to people about what they need and build what’s missing. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.">
 </picture>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/build-dark.svg"><img src="./assets/build-light.svg" alt="What I’m building"></picture>
 
 <a href="https://get-kuma.com/">
 <picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/kuma-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/kuma-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/kuma-dark.svg">
-  <img width="100%" src="./assets/kuma-light.svg" alt="Kuma, your AI bookkeeping bear. Text Kuma what you spent. It logs the expense and sorts it for you. Visit get-kuma.com.">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/kuma-card-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/kuma-card-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kuma-card-dark.svg">
+  <img width="100%" src="./assets/kuma-card-light.svg" alt="Kuma, your AI bookkeeping bear. Text Kuma what you spent. It logs the expense and sorts it for you. Visit get-kuma.com.">
 </picture>
 </a>
 
 <picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/marko-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/marko-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/marko-dark.svg">
-  <img width="100%" src="./assets/marko-light.svg" alt="Marko. I built Marko so fans could rate their team and talk about the game. A fan rates Cornell’s performance in a hockey game against Harvard.">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/marko-card-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/marko-card-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marko-card-dark.svg">
+  <img width="100%" src="./assets/marko-card-light.svg" alt="Marko. I built Marko so fans could rate their team and talk about the game. A fan rates Cornell’s performance in a hockey game against Harvard.">
 </picture>
 
 <picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/p5-canvas-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/p5-canvas-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p5-canvas-dark.svg">
-  <img width="100%" src="./assets/p5-canvas-light.svg" alt="p5.js design tools. I built a canvas so researchers at Cornell’s Hybrid Body Lab could design circuit traces for on-skin devices. HCI research support.">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/p5-tools-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/p5-tools-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p5-tools-dark.svg">
+  <img width="100%" src="./assets/p5-tools-light.svg" alt="p5.js design tools. I built a canvas so researchers at Cornell’s Hybrid Body Lab could design circuit traces for on-skin devices. HCI research support.">
 </picture>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg"><img src="./assets/contact-light.svg" alt="Contact me"></picture>
