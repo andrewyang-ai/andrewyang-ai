@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/city-bear-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/city-bear-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/city-bear-dark.svg">
-  <img width="100%" src="./assets/city-bear-light.svg" alt="Hey, I’m Andrew. I talk to people about what they need and build what’s missing. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/bear-status-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/bear-status-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bear-status-dark.svg">
+  <img width="100%" src="./assets/bear-status-light.svg" alt="Hey, I’m Andrew. I talk to people about what they need and build what’s missing. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.">
 </picture>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/build-dark.svg"><img src="./assets/build-light.svg" alt="What I’m building"></picture>
