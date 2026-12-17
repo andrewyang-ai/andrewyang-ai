@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/coral-hello-rest-mobile-dark.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/coral-hello-rest-mobile-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/coral-hello-rest-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coral-hello-rest-light.svg">
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/coral-hello-terminal-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/coral-hello-terminal-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coral-hello-terminal-dark.svg">
-  <img width="100%" src="./assets/coral-hello-terminal-light.svg" alt="Hey, I’m Andrew. I like to talk to people. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/coral-intro-rest-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/coral-intro-rest-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/coral-intro-rest-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coral-intro-rest-light.svg">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/coral-intro-terminal-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/coral-intro-terminal-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coral-intro-terminal-dark.svg">
+  <img width="100%" src="./assets/coral-intro-terminal-light.svg" alt="Hey, I’m Andrew. I like to talk to people about what they need and build what’s missing.. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.">
 </picture>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coral-build-dark.svg"><img src="./assets/coral-build-light.svg" alt="What I’m building"></picture>

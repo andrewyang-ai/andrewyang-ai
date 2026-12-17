@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 304" width="720" height="304" role="img" font-family="Menlo,Consolas,Liberation Mono,monospace"><title>Hey, I’m Andrew. I like to talk to people. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 304" width="720" height="304" role="img" font-family="Menlo,Consolas,Liberation Mono,monospace"><title>Hey, I’m Andrew. I like to talk to people about what they need and build what’s missing.. A pixel bear codes, sips coffee and launches a rocket in San Francisco, New York, Beijing, and Montréal.</title><style>
     .ny,.bj,.mtl,.place1,.place2,.place3{opacity:0}
     .ny{animation:ny 24s linear infinite}.bj{animation:bj 24s linear infinite}.mtl{animation:mtl 24s linear infinite}
     @keyframes ny{0%,22%,53%,100%{opacity:0}25%,50%{opacity:1}}
@@ -27,13 +27,21 @@
 .reveal0{animation:reveal0 975ms steps(15,end) 250ms both}
 .track0{animation:track0 975ms steps(15,end) 250ms both}
 .bar0{animation:showBar 1405ms step-end 0ms forwards}
-@keyframes reveal1{from{transform:translateX(-238.75px)}to{transform:translateX(0)}}
-@keyframes track1{from{transform:translateX(0)}to{transform:translateX(238.75px)}}
-.reveal1{animation:reveal1 950ms steps(25,end) 1405ms both}
-.track1{animation:track1 950ms steps(25,end) 1405ms both}
-.bar1{animation:showBar 950ms step-end 1405ms,blinkBar 1.2s step-end 2355ms infinite}
-
-    
+@keyframes reveal1{from{transform:translateX(-229.2px)}to{transform:translateX(0)}}
+@keyframes track1{from{transform:translateX(0)}to{transform:translateX(229.2px)}}
+.reveal1{animation:reveal1 912ms steps(24,end) 1405ms both}
+.track1{animation:track1 912ms steps(24,end) 1405ms both}
+.bar1{animation:showBar 997ms step-end 1405ms forwards}
+@keyframes reveal2{from{transform:translateX(-229.2px)}to{transform:translateX(0)}}
+@keyframes track2{from{transform:translateX(0)}to{transform:translateX(229.2px)}}
+.reveal2{animation:reveal2 912ms steps(24,end) 2402ms both}
+.track2{animation:track2 912ms steps(24,end) 2402ms both}
+.bar2{animation:showBar 997ms step-end 2402ms forwards}
+@keyframes reveal3{from{transform:translateX(-210.1px)}to{transform:translateX(0)}}
+@keyframes track3{from{transform:translateX(0)}to{transform:translateX(210.1px)}}
+.reveal3{animation:reveal3 836ms steps(22,end) 3399ms both}
+.track3{animation:track3 836ms steps(22,end) 3399ms both}
+.bar3{animation:showBar 836ms step-end 3399ms,blinkBar 1.2s step-end 4235ms infinite}
 .sunny{display:none}.daylight .sunny{display:inline}.daylight .tw{display:none}
 .daylight .gulls{animation:glide 13s steps(36) infinite alternate}
 @keyframes glide{from{transform:translate(-9px,2px)}to{transform:translate(26px,-3px)}}
@@ -369,8 +377,16 @@
 <clipPath id="line0"><rect class="reveal0" x="-1" y="-32" width="276" height="41"/></clipPath>
 <g clip-path="url(#line0)"><text x="0" y="0" fill="#fff4ee" font-size="32" font-weight="700" textLength="275" lengthAdjust="spacingAndGlyphs">Hey, I’m Andrew</text></g>
 <g class="typingBar bar0"><rect class="track0" x="3" y="0" width="15" height="4" fill="#ed9089"/></g>
-</g><g transform="translate(32 151)">
-<clipPath id="line1"><rect class="reveal1" x="-1" y="-17" width="239.75" height="26"/></clipPath>
-<g clip-path="url(#line1)"><text x="0" y="0" fill="#f0f2f4" font-size="17" font-weight="400" textLength="238.75" lengthAdjust="spacingAndGlyphs">I like to talk to people.</text></g>
+</g><g transform="translate(32 137)">
+<clipPath id="line1"><rect class="reveal1" x="-1" y="-17" width="230.2" height="26"/></clipPath>
+<g clip-path="url(#line1)"><text x="0" y="0" fill="#f0f2f4" font-size="17" font-weight="400" textLength="229.2" lengthAdjust="spacingAndGlyphs">I like to talk to people</text></g>
 <g class="typingBar bar1"><rect class="track1" x="1" y="0" width="9" height="2.5" fill="#ed9089"/></g>
-</g></g><g transform="translate(32 221)"><g class="aycode"><g transform="translate(0 -15)" shape-rendering="crispEdges"><path fill="#ed9089" d="M1 3h3v2h2v2h2v2h2v3H8v2H6v2H4v2H1v-3h2v-2h2v-2h2v-1H5V8H3V6H1zM11 15h9v3h-9Z"/></g><text x="28" y="0" fill="#ed9089" font-size="15" font-weight="700">Writing code</text><rect x="142" y="-3" width="3" height="3" fill="#ed9089" class="dot0"/><rect x="148" y="-3" width="3" height="3" fill="#ed9089" class="dot1"/><rect x="154" y="-3" width="3" height="3" fill="#ed9089" class="dot2"/></g><g class="aysip"><g transform="translate(0 -15)" shape-rendering="crispEdges"><path fill="#ed9089" d="M2 6h13v2h4v6h-4v2h-2v2H5v-2H2z"/><path fill="#161b22" d="M15 10h2v2h-2z"/><path fill="#fff1d2" d="M4 8h2v6H4zM5 1h2v3H5zM10 0h2v4h-2z"/></g><text x="28" y="0" fill="#ed9089" font-size="15" font-weight="700">Caffeinating</text><rect x="142" y="-3" width="3" height="3" fill="#ed9089" class="dot0"/><rect x="148" y="-3" width="3" height="3" fill="#ed9089" class="dot1"/><rect x="154" y="-3" width="3" height="3" fill="#ed9089" class="dot2"/></g><g class="ayship"><g transform="translate(0 -15)" shape-rendering="crispEdges"><path fill="#fff1d2" d="M10 3h4V1h5v7h-2v3h-3v2h-3v2H8v-2H6v-2H4V8h3V5h3z"/><path fill="#c75252" d="M14 1h5v5h-3V4h-2zM2 8h5v2H2zM10 13h3v5h-3zM4 13h3v3H5v2H1v-3h3z"/><path fill="#161b22" d="M11 6h3v3h-3z"/><path fill="#ed9089" d="M3 14h3v2H3z"/></g><text x="28" y="0" fill="#ed9089" font-size="15" font-weight="700">Shipping it</text><rect x="133" y="-3" width="3" height="3" fill="#ed9089" class="dot0"/><rect x="139" y="-3" width="3" height="3" fill="#ed9089" class="dot1"/><rect x="145" y="-3" width="3" height="3" fill="#ed9089" class="dot2"/></g></g></g></g></svg>
+</g><g transform="translate(32 161)">
+<clipPath id="line2"><rect class="reveal2" x="-1" y="-17" width="230.2" height="26"/></clipPath>
+<g clip-path="url(#line2)"><text x="0" y="0" fill="#f0f2f4" font-size="17" font-weight="400" textLength="229.2" lengthAdjust="spacingAndGlyphs">about what they need and</text></g>
+<g class="typingBar bar2"><rect class="track2" x="1" y="0" width="9" height="2.5" fill="#ed9089"/></g>
+</g><g transform="translate(32 185)">
+<clipPath id="line3"><rect class="reveal3" x="-1" y="-17" width="211.1" height="26"/></clipPath>
+<g clip-path="url(#line3)"><text x="0" y="0" fill="#f0f2f4" font-size="17" font-weight="400" textLength="210.1" lengthAdjust="spacingAndGlyphs">build what’s missing..</text></g>
+<g class="typingBar bar3"><rect class="track3" x="1" y="0" width="9" height="2.5" fill="#ed9089"/></g>
+</g></g><g transform="translate(32 235)"><g class="aycode"><g transform="translate(0 -15)" shape-rendering="crispEdges"><path fill="#ed9089" d="M1 3h3v2h2v2h2v2h2v3H8v2H6v2H4v2H1v-3h2v-2h2v-2h2v-1H5V8H3V6H1zM11 15h9v3h-9Z"/></g><text x="28" y="0" fill="#ed9089" font-size="15" font-weight="700">Writing code</text><rect x="142" y="-3" width="3" height="3" fill="#ed9089" class="dot0"/><rect x="148" y="-3" width="3" height="3" fill="#ed9089" class="dot1"/><rect x="154" y="-3" width="3" height="3" fill="#ed9089" class="dot2"/></g><g class="aysip"><g transform="translate(0 -15)" shape-rendering="crispEdges"><path fill="#ed9089" d="M2 6h13v2h4v6h-4v2h-2v2H5v-2H2z"/><path fill="#161b22" d="M15 10h2v2h-2z"/><path fill="#fff1d2" d="M4 8h2v6H4zM5 1h2v3H5zM10 0h2v4h-2z"/></g><text x="28" y="0" fill="#ed9089" font-size="15" font-weight="700">Caffeinating</text><rect x="142" y="-3" width="3" height="3" fill="#ed9089" class="dot0"/><rect x="148" y="-3" width="3" height="3" fill="#ed9089" class="dot1"/><rect x="154" y="-3" width="3" height="3" fill="#ed9089" class="dot2"/></g><g class="ayship"><g transform="translate(0 -15)" shape-rendering="crispEdges"><path fill="#fff1d2" d="M10 3h4V1h5v7h-2v3h-3v2h-3v2H8v-2H6v-2H4V8h3V5h3z"/><path fill="#c75252" d="M14 1h5v5h-3V4h-2zM2 8h5v2H2zM10 13h3v5h-3zM4 13h3v3H5v2H1v-3h3z"/><path fill="#161b22" d="M11 6h3v3h-3z"/><path fill="#ed9089" d="M3 14h3v2H3z"/></g><text x="28" y="0" fill="#ed9089" font-size="15" font-weight="700">Shipping it</text><rect x="133" y="-3" width="3" height="3" fill="#ed9089" class="dot0"/><rect x="139" y="-3" width="3" height="3" fill="#ed9089" class="dot1"/><rect x="145" y="-3" width="3" height="3" fill="#ed9089" class="dot2"/></g></g></g></g></svg>
