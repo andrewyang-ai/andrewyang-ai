@@ -22,16 +22,17 @@
 
 <a href="https://zenodo.org/records/25588386">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-team-rest-mobile-dark.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/mediatorbench-team-rest-mobile-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-team-rest-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/mediatorbench-team-rest-light.svg">
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-team-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/mediatorbench-team-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-team-dark.svg">
-  <img width="100%" src="./assets/mediatorbench-team-light.svg" alt="MediatorBench. Can AI mediate fairly? I built a benchmark to test whether AI can hear both sides and still say who’s responsible. Sam and Lee sit beside their AI agents, who present each side to a robot judge. Sam ate Lee’s labeled lunch after missing a meal. Who should replace it? Read the paper on Zenodo.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-rest-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/mediatorbench-dialogue-rest-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-rest-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/mediatorbench-dialogue-rest-light.svg">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/mediatorbench-dialogue-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-dark.svg">
+  <img width="100%" src="./assets/mediatorbench-dialogue-light.svg" alt="MediatorBench. Can AI mediate fairly? I built a benchmark to test whether AI can hear both sides and still say who’s responsible. Sam and Lee sit beside their AI agents, who present each side to a robot judge. Sam ate Lee’s labeled lunch after missing a meal. In this example, the judge asks Sam to pack a new lunch for Lee. Read the paper on Zenodo.">
 </picture>
-</a>
+</a><br>
+<a href="https://zenodo.org/records/25588386"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-paper-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/mediatorbench-paper-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-paper-dark.svg"><img width="50%" src="./assets/mediatorbench-paper-light.svg" alt="Read paper on Zenodo"></picture></a><a href="https://github.com/andrewyang-ai/mediator-bench"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-code-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/mediatorbench-code-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-code-dark.svg"><img width="50%" src="./assets/mediatorbench-code-light.svg" alt="View code on GitHub"></picture></a>
 
 <picture>
   <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/marko-alpha-mobile-dark.svg">
