@@ -20,6 +20,7 @@
 </picture>
 </a>
 
+<p>
 <a href="https://zenodo.org/records/25588386"><picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-read-rest-mobile-dark.svg">
   <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/mediatorbench-inline-read-rest-mobile-light.svg">
@@ -38,6 +39,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-github-dark.svg">
   <img width="100%" src="./assets/mediatorbench-inline-github-light.svg" alt="GitHub – MediatorBench source code">
 </picture></a>
+</p>
 
 <picture>
   <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/marko-alpha-mobile-dark.svg">
