@@ -20,6 +20,19 @@
 </picture>
 </a>
 
+<a href="https://zenodo.org/records/25588386">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-rest-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/mediatorbench-rest-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-rest-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/mediatorbench-rest-light.svg">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/mediatorbench-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dark.svg">
+  <img width="100%" src="./assets/mediatorbench-light.svg" alt="MediatorBench. Can AI mediate fairly? I built a benchmark to test whether AI can hear both sides and still say who’s responsible. In this example, one person ate someone else’s lunch. Who should replace it? Read the paper on Zenodo.">
+</picture>
+</a>
+
 <picture>
   <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/marko-alpha-mobile-dark.svg">
   <source media="(max-width: 620px)" srcset="./assets/marko-alpha-mobile-light.svg">
