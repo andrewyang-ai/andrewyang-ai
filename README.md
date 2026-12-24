@@ -29,7 +29,7 @@
   <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-mobile-dark.svg">
   <source media="(max-width: 620px)" srcset="./assets/mediatorbench-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dark.svg">
-  <img width="100%" src="./assets/mediatorbench-light.svg" alt="MediatorBench. Can AI mediate fairly? I built a benchmark to test whether AI can hear both sides and still say who’s responsible. In this example, one person ate someone else’s lunch. Who should replace it? Read the paper on Zenodo.">
+  <img width="100%" src="./assets/mediatorbench-light.svg" alt="MediatorBench. Can AI mediate fairly? I built a benchmark to test whether AI can hear both sides and still say who’s responsible. Two AI agents present Sam’s and Lee’s sides to a robot judge. Sam ate Lee’s labeled lunch after missing a meal. Who should replace it? Read the paper on Zenodo.">
 </picture>
 </a>
 
