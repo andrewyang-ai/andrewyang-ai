@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 216 720 58" width="720" height="58" role="img"><title>GitHub – MediatorBench source code</title><style>.speaks,.question{opacity:0}
+.eyeL,.eyeR{animation:blink 4.6s steps(2) infinite}
+.eyeR{animation-delay:-2.3s}
+@keyframes advocate{
+0%,30%,100%{transform:translate(0,0) rotate(0)}
+5%,18%{transform:translate(3px,-6px) rotate(-7deg)}
+10%,24%{transform:translate(4px,0) rotate(7deg)}
+14%,27%{transform:translate(3px,-3px) rotate(-3deg)}}
+@keyframes turn{
+0%,100%{transform:translate(0,0) rotate(0)}
+5%,25%{transform:translate(-6px,-1px) rotate(-10deg)}
+14%{transform:translate(-5px,2px) rotate(-6deg)}
+36%,56%{transform:translate(6px,-1px) rotate(10deg)}
+45%{transform:translate(5px,2px) rotate(6deg)}
+64%,78%,92%{transform:translate(0,-3px) rotate(0)}
+71%,85%{transform:translate(0,3px) rotate(0)}}
+@keyframes look{0%,100%{transform:translateX(0)}5%,26%{transform:translateX(-3px)}36%,57%{transform:translateX(3px)}64%{transform:translateX(0)}}
+@keyframes speak{0%,4%,10%,16%,22%,28%,100%{opacity:0}1%,7%,13%,19%,25%{opacity:1}}
+@keyframes sam{
+0%,100%{opacity:0;transform:translateY(5px) scale(.8)}
+3%{opacity:1;transform:translateY(-1px) scale(1.025)}
+5%,96%{opacity:1;transform:none}}
+@keyframes lee{
+0%,31%,100%{opacity:0;transform:translateY(5px) scale(.8)}
+34%{opacity:1;transform:translateY(-1px) scale(1.025)}
+36%,96%{opacity:1;transform:none}}
+@keyframes blink{0%,92%,98%,100%{transform:scaleY(1)}94%,96%{transform:scaleY(.25)}}
+@keyframes reply{0%,62%,99%,100%{opacity:0}64%,96%{opacity:1}}
+.agent{animation:advocate 9s steps(4) infinite}
+.judge{animation:turn 9s steps(5) infinite}
+.gaze{animation:look 9s steps(3) infinite}
+.eyes{animation:blink 4.1s steps(2) infinite}
+.right .eyes{animation-delay:-1.8s}
+.gaze .eyes{animation-delay:-.9s}
+.voice{transform-box:fill-box;transform-origin:50% 100%}
+.voice.left{animation:sam 9s ease-out infinite}
+.voice.right{animation:lee 9s ease-out infinite}
+.speaks{animation:speak 9s steps(1) infinite}
+.question{animation:ask 9s linear infinite}
+@keyframes ask{0%,60%,100%{opacity:1}62%,98%{opacity:0}}
+.answer{animation:reply 9s linear infinite}
+.agent.right,.speaks.right{animation-delay:-6.2s}
+.center{animation-delay:-3.3s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#282330"/><stop offset="1" stop-color="#965758"/></linearGradient><linearGradient id="window" x2="0" y2="1"><stop stop-color="#242333"/><stop offset=".49" stop-color="#624053"/><stop offset=".85" stop-color="#e68277"/><stop offset="1" stop-color="#ffb691"/></linearGradient><clipPath id="room"><rect width="182" height="117" rx="8"/></clipPath></defs><rect x="0.5" y="0.5" width="719" height="273" fill="#fcf8f7" rx="18" stroke="#e3d2d1"/><text x="28" y="239" font-family="Menlo,Consolas,Liberation Mono,monospace" font-size="16" fill="#a63943" font-weight="700" text-anchor="start" >GitHub</text><path d="M95.8 238l10-10m-9 0h9v9" fill="none" stroke="#a63943" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(334 20) scale(2)" ><g clip-path="url(#room)" shape-rendering="crispEdges"><rect x="0" y="98" width="182" height="19" fill="#201e2a" rx="0" /><rect x="0" y="98" width="182" height="1" fill="#493544" rx="0" /><g class="question"><text x="91" y="111" font-family="Menlo,Consolas,Liberation Mono,monospace" font-size="8" fill="#fff0de" font-weight="700" text-anchor="middle" >Who should replace the lunch?</text></g><g class="answer"><rect x="0" y="98" width="182" height="19" fill="#24413f" rx="0" /><rect x="0" y="98" width="182" height="1" fill="#95f6df" rx="0" /><text x="91" y="111" font-family="Menlo,Consolas,Liberation Mono,monospace" font-size="8" fill="#95f6df" font-weight="700" text-anchor="middle" >Sam, pack a new lunch for Lee.</text></g></g></g></svg>

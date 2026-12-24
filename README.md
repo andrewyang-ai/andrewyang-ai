@@ -20,19 +20,24 @@
 </picture>
 </a>
 
-<a href="https://zenodo.org/records/25588386">
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-rest-mobile-dark.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/mediatorbench-dialogue-rest-mobile-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-rest-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/mediatorbench-dialogue-rest-light.svg">
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-mobile-dark.svg">
-  <source media="(max-width: 620px)" srcset="./assets/mediatorbench-dialogue-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-dialogue-dark.svg">
-  <img width="100%" src="./assets/mediatorbench-dialogue-light.svg" alt="MediatorBench. Can AI mediate fairly? I built a benchmark to test whether AI can hear both sides and still say who’s responsible. Sam and Lee sit beside their AI agents, who present each side to a robot judge. Sam ate Lee’s labeled lunch after missing a meal. In this example, the judge asks Sam to pack a new lunch for Lee. Read the paper on Zenodo.">
-</picture>
-</a><br>
-<a href="https://zenodo.org/records/25588386"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-paper-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/mediatorbench-paper-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-paper-dark.svg"><img width="50%" src="./assets/mediatorbench-paper-light.svg" alt="Read paper on Zenodo"></picture></a><a href="https://github.com/andrewyang-ai/mediator-bench"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-code-mobile-dark.svg"><source media="(max-width: 620px)" srcset="./assets/mediatorbench-code-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-code-dark.svg"><img width="50%" src="./assets/mediatorbench-code-light.svg" alt="View code on GitHub"></picture></a>
+<a href="https://zenodo.org/records/25588386"><picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-read-rest-mobile-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="./assets/mediatorbench-inline-read-rest-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-read-rest-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/mediatorbench-inline-read-rest-light.svg">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-read-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/mediatorbench-inline-read-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-read-dark.svg">
+  <img align="top" width="100%" src="./assets/mediatorbench-inline-read-light.svg" alt="MediatorBench. Can AI mediate fairly? I built a benchmark to test whether AI can hear both sides and still say who’s responsible. Sam and Lee sit beside their AI agents, who present each side to a robot judge. Sam ate Lee’s labeled lunch after missing a meal. In this example, the judge asks Sam to pack a new lunch for Lee. Read the paper on Zenodo.">
+</picture></a><br>
+<a href="https://github.com/andrewyang-ai/mediator-bench"><picture>
+  <source media="(min-width: 621px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-github-rest-dark.svg">
+  <source media="(min-width: 621px) and (prefers-reduced-motion: reduce)" srcset="./assets/mediatorbench-inline-github-rest-light.svg">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-github-mobile-dark.svg">
+  <source media="(max-width: 620px)" srcset="./assets/mediatorbench-inline-github-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mediatorbench-inline-github-dark.svg">
+  <img width="100%" src="./assets/mediatorbench-inline-github-light.svg" alt="GitHub – MediatorBench source code">
+</picture></a>
 
 <picture>
   <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/marko-alpha-mobile-dark.svg">
